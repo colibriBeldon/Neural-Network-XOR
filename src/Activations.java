@@ -1,11 +1,10 @@
 public class Activations {
     public static double Sigmoid(double x) {//Sigmoid function
-        return (1.0 / (1.0 + MathExp(-x)) );
+        return (1.0 / (1.0 + Math.exp(-x)) );
     }
 
-    public static double SigmoidDerivative(double x) {
-        double expNegX = MathExp(-x);
-        return expNegX / MathPow(1.0 + expNegX, 2);
+    public static double SigmoidDerivative(double s) {
+        return s * (1.0 - s);
     }
 
 }
